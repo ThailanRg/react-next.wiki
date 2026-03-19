@@ -34,7 +34,11 @@ Gera o arquivo gitignore já configurado para não considerar changes em alguns 
 
 Agora iremos adicionar alguns scripts em nosso package json, para ser executado via terminal
 
-`{ "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint", "lint:fix": "eslint --fix" } }`
+<img width="498" height="289" alt="image" src="https://github.com/user-attachments/assets/0bd6a96b-8107-4a92-8ff7-6daea50e62ab" />
 
-
+dev = rodar o projeto
+build = preparar para produção
+start = rodar versão final
+lint = procurar erros
+lint:fix = corrigir erros automaticamente
 
