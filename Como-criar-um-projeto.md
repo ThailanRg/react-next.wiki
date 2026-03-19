@@ -30,5 +30,11 @@ Gera o arquivo gitignore já configurado para não considerar changes em alguns 
 
 > quando comando se inicia com NPX isso sinigica que o pacote será executado virtualmente, ele não será instalado no local, isso evita o downaload de arquivos para o projeto.
 
+# Scripts
+
+Agora iremos adicionar alguns scripts em nosso package json, para ser executado via terminal
+
+`{ "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint", "lint:fix": "eslint --fix" } }`
+
 
 
