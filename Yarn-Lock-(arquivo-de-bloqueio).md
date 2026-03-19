@@ -1,3 +1,5 @@
+[doc oficial](https://classic.yarnpkg.com/blog/2016/11/24/lockfiles-for-all/?utm_source=chatgpt.com)
+
 O Yarn é um novo gerenciador de pacotes que criamos para ser consistente e confiável. Ao instalar centenas ou até milhares de pacotes de terceiros da internet, você quer ter certeza de que está executando o mesmo código em todos os sistemas.
 
 O fio mantém a consistência entre as máquinas de duas maneiras principais:
