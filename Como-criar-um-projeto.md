@@ -8,7 +8,7 @@ Rodei o comando para criar o projeto:
 
 Ele cria um novo projeto Node.js automaticamente e também 2 arquivos yarn.lock e package.json.
 
-## yarn lock
+## [yarn lock](https://github.com/ThailanRg/react-next/wiki/Yarn-Lock-(arquivo-de-bloqueio))
 
 O arquivo yarn.lock existe para garantir que o projeto seja instalado sempre da mesma forma em qualquer computador. Isso acontece porque o package.json define apenas quais dependências o projeto usa, mas não guarda a versão exata que foi instalada.
 
