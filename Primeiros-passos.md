@@ -1,4 +1,4 @@
-Instalei o node.js através do proprio site oficia https://nodejs.org/pt-br
+Instalei o node.js seguindo a doc https://nodejs.org/pt-br
 
 Acessei a pagina oficial da Vercel, fui na sessão getting-started https://nextjs.org/docs/app/getting-started/installation.
 
@@ -6,9 +6,29 @@ Rodei o comando para criar o projeto:
 
 `yarn init -y` 
 
-Ele cria um novo projeto Node.js automaticamente. O comando vai criar um arquivo package.json esse arquivo é tipo o cérebro do projeto.
+Ele cria um novo projeto Node.js automaticamente e também 2 arquivos yarn.lock e package.json.
+
+## yarn lock
+
+O arquivo yarn.lock existe para garantir que o projeto seja instalado sempre da mesma forma em qualquer computador. Isso acontece porque o package.json define apenas quais dependências o projeto usa, mas não guarda a versão exata que foi instalada.
+
+## package json
+
+Define apenas quais dependências o projeto usa
 
 `yarn add next@latest react@latest react-dom@latest | yarn add next react react-dom`
 
-Rodando o comando com latest será baixado a ultima verão das lib: next, react e react-dom. Sem o latest será considerado o mais estavel
+Rodando o comando com latest será baixado a ultima verão das lib: next, react e react-dom. Sem o latest será considerado o mais estavel. E agora o nosso arquivo “package.json” tem as dependências declaradas aqui, tanto o React quanto o React-dom quanto o Next.
+
+* React é o core do React, a lib principal do código do React. 
+* O React-dom faz a cola desse core do React, da parte do Virtual DOM com o navegador, e você poderia ter o React e o React Native para rodar no celular, por exemplo, ao invés de React-dom.
+* Next vai atuar fazendo a parte de build para nós, toda a parte de build, de gerenciamento de rotas e muitas coisas aqui, ele vai fazer para nós com o framework.
+
+`npx gitignore node`
+
+Gera o arquivo gitignore já configurado para não considerar changes em alguns arquivos
+
+> quando comando se inicia com NPX isso sinigica que o pacote será executado virtualmente, ele não será instalado no local, isso evita o downaload de arquivos para o projeto.
+
+
 
