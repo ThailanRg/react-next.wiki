@@ -12,3 +12,6 @@
 | :--------------------------------------------------------------------------------:|
 | <img width="990"  alt="image" src="https://github.com/user-attachments/assets/e6ec4747-57cf-4cf2-a490-033c483bb537" /> |
 
+|Para customizar o erro 404, criamos um arquivo com nome 404.js, mas é necessário seguir a mesma estrutura de pasta, caso contrário ele não irá encontrar a rota|
+| :--------------------------------------------------------------------------------:|
+| <img width="682" height="213" alt="image" src="https://github.com/user-attachments/assets/4e7ed262-f30e-4136-808c-038eefeb57c6" />| 
