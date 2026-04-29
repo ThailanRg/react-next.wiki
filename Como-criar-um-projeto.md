@@ -42,3 +42,17 @@ start = rodar versão final
 lint = procurar erros
 lint:fix = corrigir erros automaticamente
 
+# Via CLI
+
+Para facilitar a vida dos desenvolvedores, os criadores do Next.js criaram a ferramenta create-next-app que instala todas as dependências do framework e cria a estrutura de pastas recomendada com uma linha de comando.
+
+Abra um terminal, navegue até uma pasta desejada e execute o comando:
+
+`yarn create next-app nome-do-projetoCopiar`
+
+## Para os usuários de NPM o comando é:
+
+`npx create-next-app@latestCopiar`
+
+Para criar um novo projeto Next.js. substitua "nome-do-projeto" por algo do seu desejo e aguarde a instalação.
+
